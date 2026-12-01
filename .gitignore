@@ -1,0 +1,9 @@
+.DS_Store
+.env
+*.db
+*.sqlite
+*.test
+*.out
+coverage.*
+/bin/
+/server
